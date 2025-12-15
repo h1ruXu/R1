@@ -1,0 +1,22 @@
+--cpu=Cortex-M4.fp.sp
+"mc_4\startup_stm32f407xx.o"
+"mc_4\main.o"
+"mc_4\gpio.o"
+"mc_4\dma.o"
+"mc_4\usart.o"
+"mc_4\stm32f4xx_it.o"
+"mc_4\system_stm32f4xx.o"
+"mc_4\segger_rtt.o"
+"mc_4\segger_rtt_printf.o"
+"mc_4\vofa.o"
+"mc_4\stm32f4xx_ll_gpio.o"
+"mc_4\stm32f4xx_ll_dma.o"
+"mc_4\stm32f4xx_ll_usart.o"
+"mc_4\stm32f4xx_ll_rcc.o"
+"mc_4\stm32f4xx_ll_utils.o"
+"mc_4\stm32f4xx_ll_exti.o"
+"mc_4\dwt.o"
+--strict --scatter "MC_4\MC_4.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "MC_4.map" -o MC_4\MC_4.axf
